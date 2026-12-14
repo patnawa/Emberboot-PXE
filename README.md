@@ -5,7 +5,7 @@ Drop an ISO into a folder and Emberboot detects a boot plan, exposes its compati
 
 [![Release](https://img.shields.io/github/v/release/patnawa/Emberboot-PXE?color=e8722a)](https://github.com/patnawa/Emberboot-PXE/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Go](https://img.shields.io/badge/Go-1.25.13+-00ADD8?logo=go&logoColor=white)](go.mod)
+[![Go](https://img.shields.io/badge/Go-1.26.5+-00ADD8?logo=go&logoColor=white)](go.mod)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-lightgrey)](#deployment)
 
 ![Emberboot management console — overview](docs/screenshots/overview.png)
@@ -182,7 +182,7 @@ go build ./cmd/emberbootd     # single static binary, CGO-free
 go test ./...
 ```
 
-Go 1.25.13 or newer is required. The patch floor includes standard-library
+Go 1.26.5 or newer is required. The patch floor includes standard-library
 security fixes enforced by the vulnerability scan.
 
 Cross-compile with `GOOS=linux|windows GOARCH=amd64`. The embedded third-party boot binaries (iPXE v2.0.0, wimboot v2.9.0 — GPLv2) are pinned with SHA-256 provenance in [`internal/bootfiles/PROVENANCE.md`](internal/bootfiles/PROVENANCE.md).

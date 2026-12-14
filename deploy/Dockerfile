@@ -1,5 +1,5 @@
 # Build stage. Keep this version aligned with go.mod's security patch floor.
-FROM golang:1.25.13 AS build
+FROM golang:1.26.5 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
